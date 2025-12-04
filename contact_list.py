@@ -1,6 +1,3 @@
-from contact import Contact
-
-
 class Contact_List:
     def __init__(self):
         self.contacts = []
